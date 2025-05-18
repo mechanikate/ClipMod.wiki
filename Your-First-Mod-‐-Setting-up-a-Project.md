@@ -1,7 +1,7 @@
 `Projects` have a lot of confusing parameters, but my goal here will be to demystify them as much as possible.
 The class constructor looks like this:
 ```js
-class Project(name: String, description: String, pid: Number, price: Object, requirement: Object, todo: void, modid: String)
+class Project(name: String, description: String, pid: Number, price: Object, requirement: Object, todo: Function -> void, modid: String)
 ```
 Let's go through these one by one:
 1. `name`: The display name of the project, e.g. `"WireBuyer"`
