@@ -10,8 +10,8 @@ Let's go through these one by one:
 4. `price`: The amounts of things lost (as opposed to amount of things needed to be discovered, like `requirements`) when you buy the project, e.g. `{operations:7000}`
 5. `requirements`: When can this upgrade be seen in the available projects list? Same format as `price`.
 6. `display`: The message to send in the terminal when you buy this upgrade, e.g. `"WireBuyer activated"`
-8. `todo`: A function without a return to run when you buy an upgrade, e.g. `() => { boostLvl++; }`
-9.` modid`: The ID of your mod, generally in camelCase, e.g. `exampleMod`.
+7. `todo`: A function without a return to run when you buy an upgrade, e.g. `() => { boostLvl++; }`
+8. `modid`: The ID of your mod, generally in camelCase, e.g. `exampleMod`.
 
 After you initialize your `Project` class using the above guidelines, you can run `.setup()` on it to add it to the list of projects internally in the game.
 Then, make sure to do all this in a function that's being pushed to `clipHooks`, like this:
