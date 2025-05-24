@@ -46,4 +46,4 @@ myMod.addStrategy(
 );
 
 ```
-The 1st parameter is the name ("ENIGMA"), the 2nd is the logic, the 3rd is the description, the 4th is the ID of the strategy, the 5th is the mod ID. After that, we convert it to a project requiring 5000 ops and the "A100" strategy to be enabled, and we're home free.
+The 1st parameter is the name ("ENIGMA"), the 2nd is the logic, the 3rd is the description, the 4th is the price of the project for the strategy, the 5th is the requirements for the strategy to appear. 
