@@ -1,4 +1,4 @@
-**Getting Started**
+## Getting Started
 ***
 - Adding:
   1. [Projects](https://github.com/mechanikate/ClipMod/wiki/Your-First-Mod-%E2%80%90-Setting-up-a-Project)
