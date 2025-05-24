@@ -6,7 +6,7 @@ ClipMod lets you implement additional strategies.
 The `addStrategy` method from `Mod` helps you implement these new strategies. 
 Its method signature is as follows:
 ```js
-Mod.addStrategy(name: String, moveFunction: (currentPos: int) -> int, moveDescription: String)
+Mod.addStrategy(name: String, moveFunction: (currentPos: int) -> int, moveDescription: String, price: Object, requirement: Object)
 ``` 
 The meaning of each parameter is:
 1. `name`: The name of the strategy, usually all caps, e.g. `"BEAT LAST"`
@@ -20,7 +20,7 @@ The meaning of each parameter is:
      * `hMovePrev`: The previous move of the top player.
 3. `moveDescription`: A short synopsis on how your strategy works for the project you'll need to build for this strategy
 4. `price`: Same as `addProject`'s price parameter
-5. `requirements`: Same as `addProject`'s requirements parameter
+5. `requirement`: Same as `addProject`'s requirements parameter
 Once this method is ran, it will automatically be set up for you, unlike v1.0.0 where you had to put it in `clipHooks`.
 
 ## Example
